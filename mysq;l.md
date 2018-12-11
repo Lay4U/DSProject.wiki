@@ -1,0 +1,1 @@
+https://eikhart.com/blog/mysql-word-count-function
